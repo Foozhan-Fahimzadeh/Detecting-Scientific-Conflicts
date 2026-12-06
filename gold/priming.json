@@ -1,0 +1,21 @@
+{
+  "pair_id": "fahimzadeh-pair2",
+  "domain": "social psychology",
+  "paper_a": {
+    "title": "Automaticity of social behavior: Direct effects of trait construct and stereotype activation on action",
+    "authors": "John A. Bargh, Mark Chen, and Lara Burrows",
+    "year": 1996,
+    "doi_or_url": "https://doi.org/10.1037/0022-3514.71.2.230"
+  },
+  "paper_b": {
+    "title": "Behavioral Priming: It's All in the Mind, but Whose Mind?",
+    "authors": "Stéphane Doyen, Olivier Klein, Cora-Lise Pichon, and Axel Cleeremans",
+    "year": 2012,
+    "doi_or_url": "https://doi.org/10.1371/journal.pone.0029081"
+  },
+  "conflicting_claim": "Exposure to elderly-stereotype words is sufficient to make participants walk more slowly than neutral-word controls.",
+  "conflict_type": "replication_failure",
+  "evidence_a": "Experiments 2a and 2b, Results and Discussion: participants primed with the elderly stereotype took longer to walk down the corridor in both experiments.",
+  "evidence_b": "Experiment 1, Methods and Results: hidden infrared timing in a larger sample yielded no significant priming effect. Experiment 2, Results and Discussion and Figure 2: objectively measured slowing appeared when experimenters expected it.",
+  "explanation": "Bargh and colleagues reported that elderly-stereotype primes slowed participants’ walking. Doyen and colleagues failed to reproduce the effect in their first, automatically timed experiment. Their second experiment found slowing only when experimenters expected primed participants to slow down, qualifying the claim that the prime alone is sufficient."
+}

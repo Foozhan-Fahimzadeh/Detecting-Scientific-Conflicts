@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "The tensor-to-scalar ratio (r) value",
+  "conflict_type": "contradictory_results",
+  "explanation": "Paper A found a tensor-to-scalar ratio (r) of 0.20 ± 0.07, ruling out a value of r = 0 at a significance of 7.0σ, while Paper B found an upper limit of r < 0.12 at 95% confidence, with a median limit of r < 0.075 in lensed-ΛCDM+noise+dust simulations. These results are in direct opposition, indicating conflicting findings for the same question."
+}

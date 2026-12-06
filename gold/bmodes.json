@@ -1,0 +1,21 @@
+{
+  "pair_id": "fahimzadeh-pair3",
+  "domain": "observational cosmology",
+  "paper_a": {
+    "title": "Detection of B-Mode Polarization at Degree Angular Scales by BICEP2",
+    "authors": "BICEP2 Collaboration (P. A. R. Ade et al.)",
+    "year": 2014,
+    "doi_or_url": "https://doi.org/10.1103/PhysRevLett.112.241101"
+  },
+  "paper_b": {
+    "title": "A Joint Analysis of BICEP2/Keck Array and Planck Data",
+    "authors": "BICEP2/Keck and Planck Collaborations (P. A. R. Ade et al.)",
+    "year": 2015,
+    "doi_or_url": "https://doi.org/10.1103/PhysRevLett.114.101301"
+  },
+  "conflicting_claim": "The degree-scale B-mode excess in the BICEP2 field provides statistically significant evidence of primordial gravitational waves.",
+  "conflict_type": "outdated_information",
+  "evidence_a": "Abstract and Section XII: a lensed cosmology plus tensors fit gives r ≈ 0.20 and disfavors r = 0 at 7σ before accounting for uncertain dust.",
+  "evidence_b": "Section III.B (Likelihood Results) and the concluding discussion: the new 150 × 353 GHz cross-spectrum constrains dust, yielding strong dust evidence and r < 0.12 at 95% confidence with no significant tensor detection.",
+  "explanation": "BICEP2 measured a real polarization excess and obtained a high-significance tensor fit under a model that did not account for the uncertain dust contribution. The later joint analysis used Planck’s dust-sensitive frequency data with BICEP2/Keck observations and found no significant primordial tensor signal after fitting dust. The newer data change the interpretation of the excess while preserving the observational detection."
+}

@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "Public debt to GDP levels over 90 percent have a significant negative impact on average GDP growth.",
+  "conflict_type": "effect_size_disagreement",
+  "explanation": "Paper A shows that public debt to GDP levels over 90 percent have a significantly lower average GDP growth (roughly 1 percent lower than the lower debt burden groups and almost 4 percent lower on average). Paper B, however, argues that the effect size is much smaller, with average GDP growth being consistently around 2.2% per year for the >90% public debt/GDP category, which is a significant positive figure and not negative as claimed by Paper A."
+}

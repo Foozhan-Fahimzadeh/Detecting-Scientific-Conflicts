@@ -1,0 +1,4 @@
+.assignment-deps/
+__pycache__/
+.venv/
+*.gguf

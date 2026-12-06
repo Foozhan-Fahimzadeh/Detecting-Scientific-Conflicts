@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "The impact of public debt on GDP growth is significant only when the debt-to-GDP ratio exceeds 90 percent.",
+  "conflict_type": "contradictory_results",
+  "explanation": "Paper A suggests that there is no obvious link between debt and growth until public debt reaches a threshold of 90 percent, while Paper B argues that the impact of public debt on GDP growth is significant even at lower debt-to-GDP ratios, and that the RR estimate overstates the growth gap between the highest and next highest public debt/GDP categories by a factor of nearly two-and-a-half. Paper A found that the average GDP growth is consistently around 4% per year for the 0–30% public debt/GDP category, and around 3% per year for the 30–60% and 60–90% public debt/GDP categories. Paper B found that the average GDP growth is consistently around 4% per year for the 0–30% public debt/GDP category, and around 3% per year for the 30–60% and 60–90% public debt/GDP categories, but the average GDP growth in the >90% public debt/GDP category is −0.1% according to RR, which overstates the growth gap by a factor of nearly two-and-a-half."
+}

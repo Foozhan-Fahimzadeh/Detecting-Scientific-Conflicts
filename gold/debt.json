@@ -1,0 +1,21 @@
+{
+  "pair_id": "fahimzadeh-pair1",
+  "domain": "economics",
+  "paper_a": {
+    "title": "Growth in a Time of Debt",
+    "authors": "Carmen M. Reinhart and Kenneth S. Rogoff",
+    "year": 2010,
+    "doi_or_url": "https://doi.org/10.3386/w15639"
+  },
+  "paper_b": {
+    "title": "Does high public debt consistently stifle economic growth? A critique of Reinhart and Rogoff",
+    "authors": "Thomas Herndon, Michael Ash, and Robert Pollin",
+    "year": 2014,
+    "doi_or_url": "https://doi.org/10.1093/cje/bet075"
+  },
+  "conflicting_claim": "Among advanced economies, public debt above 90% of GDP marks a sharp drop in average real GDP growth.",
+  "conflict_type": "methodological_disagreement",
+  "evidence_a": "NBER working paper, Section II and Figure 2: in the 1946–2009 advanced-economy sample, the >90% bin reports mean growth of −0.1%.",
+  "evidence_b": "Sections 3–4, Table 5 and Figure 1: the recalculated >90% mean is +2.2% versus +3.2% at 60–90%, with no clear break at 90%.",
+  "explanation": "Reinhart and Rogoff report a sharp deterioration in growth above 90% debt-to-GDP, with −0.1% mean growth in the postwar advanced-economy sample. Herndon and colleagues obtain +2.2% after restoring excluded observations, correcting spreadsheet problems, and weighting country-years. Growth is still lower in the highest bin, but the recalculation challenges the reported sharp threshold."
+}

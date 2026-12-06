@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "Exposing individuals to a series of words linked to a particular stereotype influences behavior nonconsciously.",
+  "conflict_type": "contradictory_results",
+  "explanation": "Paper A found that participants in the elderly priming condition had a slower walking speed compared to participants in the neutral priming condition, with t(28) = 2.86, p < .01. In contrast, Paper B found that the priming effect on walking speed could not be replicated, with t(28) = 2.16, p < .05. Paper B also noted that the effect was only possible when experimenters' expectations were manipulated to expect primed participants to walk slower, suggesting that the primes alone are not sufficient to elicit the effect on walking speed."
+}

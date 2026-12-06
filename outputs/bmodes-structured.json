@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "Paper A finds r = 0.20+0.07 −0.05 with r = 0 ruled out at a significance of 7.0σ.",
+  "conflict_type": "replication_failure",
+  "explanation": "Paper A reports an upper limit of r = 0.20 with a 7.0σ significance, ruling out r = 0. Paper B performs a joint analysis using combined BICEP2/Keck and Planck maps and finds an upper limit of r < 0.12 at 95% confidence, which is significantly lower than Paper A's result."
+}

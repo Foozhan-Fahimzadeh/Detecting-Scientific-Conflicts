@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "Exposing individuals to a series of words linked to the elderly stereotype influences behavior nonconsciously.",
+  "conflict_type": "replication_failure",
+  "explanation": "Paper A reports that passive activation of the elderly stereotype results in a slower walking speed, as predicted. Paper B, however, fails to replicate this effect using a larger sample and a procedure devoid of limitations, suggesting that crucial factors in the paradigm had remained unidentified. In Experiment 2, B was able to obtain the priming effect on walking speed for both subjective and objective timings, but only by manipulating experimenters' expectations, indicating that the primes alone are not sufficient and must be in line with environmental cues such as the experimenters' behavior to elicit the effect on walking speed."
+}

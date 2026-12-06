@@ -1,0 +1,11 @@
+{
+  "model": "qwen2.5-3b-instruct-q4_k_m.gguf",
+  "temperature": 0,
+  "seed": 42,
+  "input": "sections",
+  "paper_block_sha256": {
+    "debt": "daf1e50e2d5a018fb9b1c4fbc61f2414f5a42eab615839235e076ca96b372625",
+    "priming": "cbb30a18d9f7419697b25686b49cf7d68504360702d2cdfeb2ea5c484badc43a",
+    "bmodes": "95b2c82cf08461a865bb0b861baf77db5fdc445f85f72f6f0fcd0caa70baeaeb"
+  }
+}
